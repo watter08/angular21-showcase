@@ -1,0 +1,16 @@
+import { IUser } from "../interfaces/authentication/i.user";
+
+export const USERS_MOCK: IUser[] = [
+    {
+        id: 1,
+        username: 'admin',
+        password: 'admin',
+        role: 'admin',
+    },
+    {
+        id: 2,
+        username: 'user',
+        password: 'user',
+        role: 'user',
+    }
+];
